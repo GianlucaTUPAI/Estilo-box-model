@@ -1,0 +1,22 @@
+.tono1 { background-color: lightseagreen; 
+        color: white; }
+.tono2 { background-color: fuchsia; 
+        color: white; }
+.tono3 { background-color: darkblue;
+        color: white; }
+.kolor{
+    display: flex;
+    justify-content: center;
+}
+h1 {
+    text-align: center;
+}
+.box {
+    margin: 30px; /* Espacio entre las cajas */
+    width: 1366px; /* Ancho de las cajas en la imagen */
+    height: 200px; /* Altura de las cajas en la imagen */
+    display: flex;
+    align-items: center; /* Centra el texto verticalmente */
+    justify-content: center; /* Centra el texto horizontalmente */
+    color: white; /* Texto blanco como en la imagen */
+}
